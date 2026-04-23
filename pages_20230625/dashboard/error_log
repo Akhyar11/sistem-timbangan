@@ -1,0 +1,119 @@
+[07-Mar-2023 10:41:57 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[07-Mar-2023 10:41:57 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[07-Mar-2023 10:41:57 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[07-Mar-2023 10:41:57 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[07-Mar-2023 10:41:57 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[07-Mar-2023 11:44:13 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[07-Mar-2023 11:44:13 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[07-Mar-2023 11:44:13 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[07-Mar-2023 11:44:13 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[07-Mar-2023 11:44:13 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[07-Mar-2023 11:44:23 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[07-Mar-2023 11:44:23 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[07-Mar-2023 11:44:23 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[07-Mar-2023 11:44:23 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[07-Mar-2023 11:44:23 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[11-Mar-2023 01:37:24 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[11-Mar-2023 01:37:24 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[11-Mar-2023 01:37:24 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[11-Mar-2023 01:37:24 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[11-Mar-2023 01:37:24 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[14-Mar-2023 08:04:25 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[14-Mar-2023 08:04:26 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[14-Mar-2023 08:04:26 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[14-Mar-2023 08:04:26 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[14-Mar-2023 08:04:26 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[14-Mar-2023 08:04:26 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[14-Mar-2023 08:04:32 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[14-Mar-2023 08:07:31 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[14-Mar-2023 08:07:31 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[14-Mar-2023 08:07:31 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[14-Mar-2023 08:07:31 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[14-Mar-2023 08:07:31 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[14-Mar-2023 08:09:45 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[14-Mar-2023 08:09:45 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[14-Mar-2023 08:09:45 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[14-Mar-2023 08:09:45 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[14-Mar-2023 08:09:45 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 3
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 6
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "login_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 7
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "login_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 8
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 9
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 10
+[15-Mar-2023 13:04:35 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[16-Mar-2023 13:37:56 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[19-Mar-2023 14:11:58 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[19-Mar-2023 14:11:58 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[19-Mar-2023 14:11:58 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[19-Mar-2023 14:11:58 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[19-Mar-2023 14:11:58 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[19-Mar-2023 14:27:20 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[19-Mar-2023 14:27:20 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[19-Mar-2023 14:27:20 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[19-Mar-2023 14:27:20 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[19-Mar-2023 14:27:20 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 3
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 6
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "login_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 7
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "login_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 8
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 9
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 10
+[02-Apr-2023 11:21:19 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[25-May-2023 02:39:29 UTC] PHP Warning:  Undefined variable $labelDate in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 233
+[25-May-2023 02:39:29 UTC] PHP Warning:  Undefined variable $labelTinggiBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 237
+[25-May-2023 02:39:29 UTC] PHP Warning:  Undefined variable $labelBeratBadan in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 248
+[25-May-2023 02:39:29 UTC] PHP Warning:  Undefined variable $labelIdealAtas in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 259
+[25-May-2023 02:39:29 UTC] PHP Warning:  Undefined variable $labelIdealBawah in /home/inovasi5/public_html/pengukurberat/pages/dashboard/index.php on line 270
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 3
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 6
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "login_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 7
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "login_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 8
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 9
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 10
+[25-May-2023 16:59:52 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 3
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 6
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "login_nama" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 7
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "login_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 8
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 9
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 10
+[26-May-2023 06:38:32 UTC] PHP Warning:  Undefined array key "login_role" in /home/inovasi5/public_html/pengukurberat/sessions.php on line 11
+[26-Jun-2023 10:34:27 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 2
+[26-Jun-2023 10:34:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/wadahino/public_html/pengukurberat.wadahinovasi.com/pages/dashboard/index.php:1) in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 15
+[26-Jun-2023 10:34:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 2
+[26-Jun-2023 10:34:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/wadahino/public_html/pengukurberat.wadahinovasi.com/pages/dashboard/index.php:1) in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 15
+[26-Jun-2023 10:34:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 2
+[26-Jun-2023 10:34:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/wadahino/public_html/pengukurberat.wadahinovasi.com/pages/dashboard/index.php:1) in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 15
+[26-Jun-2023 10:37:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 2
+[26-Jun-2023 10:37:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/wadahino/public_html/pengukurberat.wadahinovasi.com/pages/dashboard/index.php:1) in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 15
+[26-Jun-2023 10:38:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 2
+[26-Jun-2023 10:38:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/wadahino/public_html/pengukurberat.wadahinovasi.com/pages/dashboard/index.php:1) in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 15
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 3
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 6
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "login_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 7
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "login_id" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 8
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 9
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 10
+[26-Jun-2023 10:46:03 UTC] PHP Warning:  Undefined array key "login_role" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 11
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 3
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "akun_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 6
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "login_nama" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 7
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "login_id" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 8
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "penimbang_id" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 9
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "jenis_kel" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 10
+[27-Jun-2023 00:05:14 UTC] PHP Warning:  Undefined array key "login_role" in /home/wadahino/public_html/pengukurberat.wadahinovasi.com/sessions.php on line 11
