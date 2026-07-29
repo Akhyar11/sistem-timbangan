@@ -1,0 +1,10 @@
+# Environment Variables
+.env
+
+# Logs
+error_log
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

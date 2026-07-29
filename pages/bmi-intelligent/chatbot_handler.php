@@ -145,7 +145,7 @@ function getBMICategory($bmi) {
 // Function to call external API /api/summary
 function callExternalSummaryAPI($message) {
     // Ganti dengan URL server external Anda
-    $apiUrl = 'https://muhammad-akhyar-backend-ta.vercel.app/api/summary'; // UPDATE THIS URL
+    $apiUrl = $_ENV['API_CHATBOT_URL'] ?? 'https://muhammad-akhyar-backend-ta.vercel.app/api/summary'; // UPDATE THIS URL
     
     $postData = json_encode([
         'message' => $message

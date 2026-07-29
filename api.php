@@ -2,7 +2,7 @@
     include("koneksi.php");
     date_default_timezone_set('Asia/Jakarta');
 
-    $apiUrl = "https://muhammad-akhyar-backend-ta.vercel.app/api/iot/summary";
+    $apiUrl = $_ENV['API_URL'] ?? "https://muhammad-akhyar-backend-ta.vercel.app/api/iot/summary";
 
     // Check if penimbang_id is set in GET request
     if (!empty($_GET['penimbang_id'])) {

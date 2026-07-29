@@ -1,5 +1,34 @@
-<?php 
-    $conn = mysqli_connect('localhost', 'teknonu1_sistem-timbangan', 'sistem-timbangan', 'teknonu1_sistem-timbangan') or die ('koneksi ke database GAGAL!');
+<?php
+    // Fungsi untuk memuat file .env
+    function loadEnv($path) {
+        if (!file_exists($path)) {
+            return;
+        }
+        $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+        foreach ($lines as $line) {
+            if (strpos(trim($line), '#') === 0) {
+                continue;
+            }
+            list($name, $value) = explode('=', $line, 2);
+            $name = trim($name);
+            $value = trim($value);
+            
+            if (!array_key_exists($name, $_SERVER) && !array_key_exists($name, $_ENV)) {
+                putenv(sprintf('%s=%s', $name, $value));
+                $_ENV[$name] = $value;
+                $_SERVER[$name] = $value;
+            }
+        }
+    }
+
+    loadEnv(__DIR__ . '/.env');
+
+    $db_host = $_ENV['DB_HOST'] ?? 'localhost';
+    $db_user = $_ENV['DB_USER'] ?? 'teknonu1_sistem-timbangan';
+    $db_pass = $_ENV['DB_PASS'] ?? 'sistem-timbangan';
+    $db_name = $_ENV['DB_NAME'] ?? 'teknonu1_sistem-timbangan';
+
+    $conn = mysqli_connect($db_host, $db_user, $db_pass, $db_name) or die ('koneksi ke database GAGAL!');
 
     function query($query){
         global $conn;
